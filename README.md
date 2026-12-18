@@ -2,7 +2,7 @@
 
 **Church Projection, Worship Presentation & Live-Streaming Software**
 
-Official Website: [www.scriptora.co.in](https://www.scriptora.co.in) · Latest Downloads: [GitHub Releases](https://github.com/exodus-ministries/scriptora/releases/latest) · Download Page: [scriptora.co.in/download](https://www.scriptora.co.in/download)
+Official Website: [www.scriptora.co.in](https://www.scriptora.co.in) · Latest Downloads: [GitHub Releases](https://github.com/exodus-ministries/scriptora/releases/latest) · Download Page: [scriptora.co.in/download](https://www.scriptora.co.in/download.html)
 
 ---
 
